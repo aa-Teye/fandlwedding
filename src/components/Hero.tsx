@@ -146,7 +146,6 @@ export function Hero({ show, guest }: { show: boolean; guest?: string | null }) 
 
         <motion.div className="mt-8 flex flex-wrap justify-center gap-3" {...fade(1.25)}>
           <a href="#invitation" className="btn btn-gold">Wedding details</a>
-          <a href="#rsvp" className="btn btn-outline-gold">RSVP</a>
         </motion.div>
       </div>
 

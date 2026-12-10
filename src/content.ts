@@ -163,15 +163,6 @@ export const gifts: {
   ],
 };
 
-// RSVP: replies from the form go to the first number on WhatsApp.
-export const rsvp = {
-  by: "", // TODO e.g. "Kindly respond by 5th December 2026"
-  contacts: [
-    { name: "Bright", phone: "0546024584" },
-    { name: "Esther", phone: "0246531897" },
-  ],
-};
-
 export const faqs = [
   {
     q: "What time should I arrive?",

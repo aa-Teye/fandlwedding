@@ -14,7 +14,6 @@ const links: [string, string][] = [
   ["dress-code", "Dress Code"],
   ...(vendors.length > 0 ? ([["vendors", "Service Providers"]] as [string, string][]) : []),
   ...(gifts.accounts.length > 0 ? ([["gifts", "Gifts"]] as [string, string][]) : []),
-  ["rsvp", "RSVP"],
   ["faq", "Questions"],
 ];
 
@@ -51,9 +50,6 @@ export function Nav() {
                 <span className="gold-foil px-1 font-script text-3xl">{couple.bride[0]}</span>
               </a>
               <div className="flex items-center gap-2">
-                <a href="#rsvp" onClick={() => setOpen(false)} className="btn btn-gold px-4 py-2">
-                  RSVP
-                </a>
                 <button
                   onClick={() => setOpen(!open)}
                   aria-expanded={open}

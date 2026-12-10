@@ -12,7 +12,6 @@ import { Nav } from "@/components/Nav";
 import { Livestream } from "@/components/Livestream";
 import { MusicToggle } from "@/components/Music";
 import { PetalField } from "@/components/Petals";
-import { Rsvp } from "@/components/Rsvp";
 import { FlipPages } from "@/components/FlipPages";
 import { effects, music } from "@/content";
 
@@ -23,7 +22,7 @@ export default function Home() {
   const [skipIntro, setSkipIntro] = useState(false);
   const audioRef = useRef<HTMLAudioElement>(null);
 
-  // Links straight to a section (e.g. /#programme or /#rsvp) skip the gate.
+  // Links straight to a section (e.g. /#programme or /#venue) skip the gate.
   useEffect(() => {
     const id = window.location.hash.slice(1);
     if (!id) return;
@@ -72,7 +71,6 @@ export default function Home() {
         <DressCode />
         <Vendors />
         <Gifts />
-        <Rsvp guest={guest} />
         <Faq />
         <Note />
         <Footer />

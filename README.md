@@ -21,7 +21,7 @@ Then open http://localhost:1912 (the site uses port 1912, for 19/12).
 
 ## Edit the wedding details
 
-Everything guests see lives in [`src/content.ts`](src/content.ts): names, date, venue, schedule, order of service, ministers, dress code, gifts, RSVP contacts, FAQs and the note from the couple. Lines marked `// TODO` are placeholders still waiting for real details.
+Everything guests see lives in [`src/content.ts`](src/content.ts): names, date, venue, schedule, order of service, ministers, dress code, gifts, FAQs and the note from the couple. Lines marked `// TODO` are placeholders still waiting for real details.
 
 ## The experience
 
@@ -36,24 +36,9 @@ Turn the petals or sparkles off in `effects` in `src/content.ts`. Guests whose p
 | Page | What it's for |
 |---|---|
 | `/` | The wedding website: the gate, the invitation and all the details |
-| `/?to=Ama%20%26%20Kofi` | A personal invitation: the gate and the top of the page greet the guest by name, and their name is filled in on the RSVP form |
+| `/?to=Ama%20%26%20Kofi` | A personal invitation: the gate and the top of the page greet the guest by name |
 | `/invite` | For the couple: type guest names, then send each personal link on WhatsApp; download printable QR codes |
 | `/programme` | The order of service on its own page, for guests in church (print its QR code from `/invite`) |
-
-## RSVP and the guest list
-
-The "Confirm your attendance" form saves each reply to a Neon Postgres database through `/api/rsvp`. After sending, guests can also tell the couple on WhatsApp.
-
-The couple see every reply, with totals, at `/guests?key=YOUR_KEY`.
-
-Set these environment variables (in `.env.local` on your computer, and under **Settings → Environment Variables** on Vercel):
-
-| Variable | What it is |
-|---|---|
-| `DATABASE_URL` | The Neon connection string (the pooled one) |
-| `GUESTS_KEY` | A secret of your choice that opens the guest list page |
-
-Run `npm run db:migrate` once to create the table (it is safe to run again).
 
 ## Photos
 
