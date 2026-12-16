@@ -173,6 +173,37 @@ export const ministers: { church: string; names: string[] }[] = [
   },
 ];
 
+// Wedding photo programme: the order of the group photos after the service.
+export const photoProgramme: string[] = [
+  "Couple with officiating Ministers",
+  "Couple with Counselors",
+  "Couple with bride's parents",
+  "Couple with groom's parents",
+  "Couple with bride's family",
+  "Couple with groom's family",
+  "Couple with both families combined",
+  "Couple with siblings of bride",
+  "Couple with siblings of groom",
+  "Couple with Management and Staff of UESD",
+  "Couple with Staff of DITSO, UESD",
+  "Couple with Staff of DOSA, UESD",
+  "Couple with Management and Staff of BAFRAN Investment",
+  "Couple with Staff of IITA",
+  "Couple with Executives of NDC Adenta Constituency",
+  "Couple with the Squad (KNUST)",
+  "Couple with Old Students (Bride & Groom)",
+  "Couple with ONBI 1st Cohort and Lecturers",
+  "Couple with Landlord & Tenants, Ebey Easy's house, Somanya",
+  "Couple with friends of the bride",
+  "Couple with friends of the groom",
+  "Couple with little brides & ring bearer",
+  "Couple with bridesmaids",
+  "Couple with groomsmen",
+  "Couple with bridal party (full group)",
+  "Couple with close friends",
+  "Couple with ONC members",
+];
+
 export const dressCode = {
   title: "Colours of the Day",
   note: "Formal or traditional attire. Our colours are royal purple, tomato red and light green, if you'd like to match.", // TODO confirm wording

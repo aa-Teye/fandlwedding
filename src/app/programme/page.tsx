@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { church, couple, ministers, orderOfService, scripture, wedding } from "@/content";
+import { church, couple, ministers, orderOfService, photoProgramme, scripture, wedding } from "@/content";
 import { Corner } from "@/components/Floral";
 import { Flourish, GoldFrame } from "@/components/Ornaments";
-import { Credit, MinisterName, ProgrammeList } from "@/components/Details";
+import { Credit, MinisterName, PhotoList, ProgrammeList } from "@/components/Details";
 
 export const metadata: Metadata = {
   title: `Order of Service — ${couple.groom} & ${couple.bride}`,
@@ -51,6 +51,15 @@ export default function ProgrammePage() {
             </div>
           </section>
         ))}
+
+        {photoProgramme.length > 0 && (
+          <section className="mt-12">
+            <h2 className="text-center font-display text-2xl tracking-[0.05em] text-purple">Wedding Photo Programme</h2>
+            <div className="card mt-6 p-0">
+              <PhotoList items={photoProgramme} />
+            </div>
+          </section>
+        )}
 
         <div className="mt-12 text-center">
           <p className="font-serif text-xl italic text-purple">&ldquo;{scripture.text}&rdquo;</p>

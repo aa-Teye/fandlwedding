@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  venues, wedding, couple, schedule, orderOfService, ministers, dressCode, church,
+  venues, wedding, couple, schedule, orderOfService, ministers, photoProgramme, dressCode, church,
   gifts, faqs, note, scripture, effects, vendors,
 } from "@/content";
 import { Section, Reveal } from "./Section";
@@ -216,6 +216,39 @@ export function MinisterName({ text, className }: { text: string; className: str
       <p className={className}>{text.slice(0, i)}</p>
       <p className="font-serif text-base italic text-muted">{text.slice(i + 2)}</p>
     </div>
+  );
+}
+
+export function PhotoList({ items }: { items: string[] }) {
+  return (
+    <ol>
+      {items.map((p, i) => (
+        <li key={p} className="flex gap-4 border-b border-gold/20 px-5 py-3 last:border-0 sm:px-7">
+          <span className="w-8 shrink-0 font-display text-lg text-gold-deep">{String(i + 1).padStart(2, "0")}</span>
+          <p className="flex-1 font-serif text-lg text-purple">{p}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+export function PhotoProgramme() {
+  const [open, setOpen] = useState(false);
+  if (photoProgramme.length === 0) return null;
+  const shown = open ? photoProgramme : photoProgramme.slice(0, 6);
+  return (
+    <Section id="photos" eyebrow="After the service" title="Wedding Photo Programme" art="camera" className="champagne">
+      <Reveal className="card p-0">
+        <PhotoList items={shown} />
+      </Reveal>
+      {photoProgramme.length > 6 && (
+        <div className="mt-6 text-center">
+          <button onClick={() => setOpen(!open)} className="btn btn-outline">
+            {open ? "Show less" : `View all photo groups (${photoProgramme.length})`}
+          </button>
+        </div>
+      )}
+    </Section>
   );
 }
 
