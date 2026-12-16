@@ -198,12 +198,24 @@ export function Ministers() {
           <p className="eyebrow mb-3">{g.church}</p>
           <div className="space-y-1.5">
             {g.names.map((m) => (
-              <p key={m} className="font-serif text-2xl font-semibold text-purple">{m}</p>
+              <MinisterName key={m} text={m} className="font-serif text-2xl font-semibold text-purple" />
             ))}
           </div>
         </Reveal>
       ))}
     </Section>
+  );
+}
+
+/** "Name, church and title": the name as given, the rest smaller underneath. */
+export function MinisterName({ text, className }: { text: string; className: string }) {
+  const i = text.indexOf(", ");
+  if (i < 0) return <p className={className}>{text}</p>;
+  return (
+    <div>
+      <p className={className}>{text.slice(0, i)}</p>
+      <p className="font-serif text-base italic text-muted">{text.slice(i + 2)}</p>
+    </div>
   );
 }
 

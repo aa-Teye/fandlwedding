@@ -3,7 +3,7 @@ import Link from "next/link";
 import { church, couple, ministers, orderOfService, scripture, wedding } from "@/content";
 import { Corner } from "@/components/Floral";
 import { Flourish, GoldFrame } from "@/components/Ornaments";
-import { Credit, ProgrammeList } from "@/components/Details";
+import { Credit, MinisterName, ProgrammeList } from "@/components/Details";
 
 export const metadata: Metadata = {
   title: `Order of Service — ${couple.groom} & ${couple.bride}`,
@@ -46,9 +46,7 @@ export default function ProgrammePage() {
             <p className="eyebrow">{g.church}</p>
             <div className="mt-2 space-y-1">
               {g.names.map((m) => (
-                <p key={m} className="font-serif text-xl font-semibold text-purple">
-                  {m}
-                </p>
+                <MinisterName key={m} text={m} className="font-serif text-xl font-semibold text-purple" />
               ))}
             </div>
           </section>

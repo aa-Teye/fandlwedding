@@ -113,20 +113,66 @@ export const schedule = [
   { time: "After the service", title: "Photographs & Celebration", note: "Celebrate the newlyweds and join the photos." },
 ];
 
-// TODO: from the official wedding programme. The section shows "coming soon" while this is empty.
+// From the official wedding programme (line-up only; no times).
 export const orderOfService: {
   item: string;
   by?: string[];
   lyrics?: { stanza?: number; label?: string; lines: string[] }[];
-}[] = [];
+}[] = [
+  { item: "Tongues", by: ["Samuel Opare"] },
+  { item: "Prayers into Ceremony", by: ["Michael Ameyaw"] },
+  { item: "2nd Prayer into Ceremony", by: ["Alex Teye Ametepey"] },
+  { item: "Groom & Groom's Men Walk In (Song: Goodness of God)", by: ["MC Welcomes","ONC Choir"] },
+  { item: "Opening Prayer", by: ["Bright Mamene"] },
+  { item: "Slow & Fast Praise Songs", by: ["ONC Choir"] },
+  { item: "Introduction of Pastors & Other Dignitaries", by: ["Ps Wisdom Akakpo"] },
+  { item: "First Offering (Church)", by: ["ONC Choir"] },
+  { item: "First Hymn: To God Be The Glory", by: ["ONC Choir"] },
+  { item: "Bridal Procession (Song: See What the Lord Has Done)", by: ["ONC Choir"] },
+  { item: "Music Ministration", by: ["ONC Choir"] },
+  { item: "Word Ministration", by: ["Rev Dr Ebenezer Okronipa"] },
+  { item: "Officiation", by: ["Rev Dr Ebenezer Okronipa"] },
+  { item: "Blessing of Marriage", by: ["Rev Dr Ebenezer Okronipa"] },
+  { item: "Communion", by: ["Rev Dr Ebenezer Okronipa"] },
+  { item: "Signing of Marriage Certificate", by: ["ONC Choir"] },
+  { item: "Praises & 2nd Offering (Couple)", by: ["ONC Choir"] },
+  { item: "Presentation to Congregation", by: ["Rev Dr Ebenezer Okronipa"] },
+  { item: "Announcements", by: ["MC/Pastor"] },
+  { item: "Closing Prayer", by: ["Rev Dr Ebenezer Okronipa"] },
+  { item: "Benediction", by: ["Rev Dr Ebenezer Okronipa"] },
+  { item: "Bridal Recession", by: ["MC/Pastor"] },
+];
 
 export const church = {
   name: "Overcomers Nation Church",
   short: "ONC",
 };
 
-// TODO: officiating ministers, grouped by church. Hidden while empty.
-export const ministers: { church: string; names: string[] }[] = [];
+// Officiating ministers. Text after the first comma (church, title) shows smaller under the name.
+export const ministers: { church: string; names: string[] }[] = [
+  {
+    church: "Officiating Ministers",
+    names: [
+      "Rev. Dr. Ebenezer Okronipa",
+      "Rev. Prosper Kofi Geraldo",
+      "Apostle Kofi Aidoo",
+      "Apostle James Amartey",
+      "Pastor Wisdom Yao Akakpo",
+      "LP Mrs. Esther Okronipa",
+    ],
+  },
+  {
+    church: "Other Officiating Ministers",
+    names: [
+      "Rev. Wisdom M. K. Balamey, General Overseer of Truth Chapel Ministries International, Accra",
+      "Rev. Mrs. Victoria Wilson Balamey, The Truth Chapel Ministries International, Accra",
+      "Prophet Livingstone Balamey, Founder and Leader of Restituted Life Chapel International, Accra",
+      "Pastor Roderick Ankrah, Daybreak Chapel International, Dansoman",
+      "Pastor Henry Ankrah, Grace Chapel International, Accra",
+      "Apostle David Afreh",
+    ],
+  },
+];
 
 export const dressCode = {
   title: "Colours of the Day",
