@@ -162,14 +162,13 @@ export const ministers: { church: string; names: string[] }[] = [
     ],
   },
   {
-    church: "Other Officiating Ministers",
+    church: "Other Ministers",
     names: [
       "Rev. Wisdom M. K. Balamey, General Overseer of Truth Chapel Ministries International, Accra",
       "Rev. Mrs. Victoria Wilson Balamey, The Truth Chapel Ministries International, Accra",
       "Prophet Livingstone Balamey, Founder and Leader of Restituted Life Chapel International, Accra",
       "Pastor Roderick Ankrah, Daybreak Chapel International, Dansoman",
       "Pastor Henry Ankrah, Grace Chapel International, Accra",
-      "Apostle David Afreh",
     ],
   },
 ];
